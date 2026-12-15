@@ -1,8 +1,8 @@
 // 1. Selecionando os elementos do HTML
-const formBuscaLivros = document.getElementById('form-busca-livros');
-const inputTermo = document.getElementById('input-termo');
-const statusLivros = document.getElementById('status-livros');
-const catalogoLivros = document.getElementById('catalogo-livros');
+const formBuscaLivros = document.getElementById('');
+const inputTermo = document.getElementById('');
+const statusLivros = document.getElementById('');
+const catalogoLivros = document.getElementById('');
 
 // 2. Função assíncrona para pesquisar livros por termo
 async function buscarLivros(termo) {
