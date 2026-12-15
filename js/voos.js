@@ -1,8 +1,8 @@
 // 1. Selecionando os elementos do HTML
-const btnAtualizarVoos = document.getElementById('btn-atualizar-voos');
-const statusVoos = document.getElementById('status-voos');
-const painelVoos = document.getElementById('painel-voos');
-const totalVoos = document.getElementById('total-voos');
+const btnAtualizarVoos = document.getElementById('');
+const statusVoos = document.getElementById('');
+const painelVoos = document.getElementById('');
+const totalVoos = document.getElementById('');
 
 // 2. Função assíncrona para buscar voos ativos no mundo
 async function buscarVoos() {
