@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Imgflip Memes - Hector Ryan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="btn-voltar">← Voltar ao Portfólio</a>
+    <span class="badge-aluno">Hector Ryan • CrieGames</span>
+  </header>
+
+  <main class="card-api">
+    <h1>😂 Gerador de Templates de Memes</h1>
+    <p class="subtitulo">Consumo da API pública <code>api.imgflip.com/get_memes</code></p>
+
+    <button id="btn-sortear-meme" class="btn-acao">Sortear Novo Meme</button>
+    <button id="btn-compartilhar-meme" class="btn-acao" disabled>Compartilhar Meme</button>
+
+    <!-- Usamos a classe extra "modo-meme" para não cortar as bordas do meme -->
+    <div class="caixa-imagem modo-meme">
+      <p id="status-meme" class="status-texto">Carregando catálogo de memes...</p>
+      <img id="foto-meme" src="" alt="Template de meme">
+    </div>
+
+    <div class="info-extra">
+      Nome do Template: <span id="nome-meme">...</span> | 
+      Resolução: <span id="dimensao-meme">...</span>
+    </div>
+  </main>
+
+  <script src="js/memes.js"></script>
+</body>
+</html>

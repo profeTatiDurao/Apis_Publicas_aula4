@@ -1,0 +1,194 @@
+/* Reset básico e configurações globais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #0b0f19;
+  color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+/* Barra superior com botão voltar */
+.topbar {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.btn-voltar {
+  text-decoration: none;
+  color: #94a3b8;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background-color: #131b2e;
+  border: 1px solid #1e293b;
+  transition: all 0.2s;
+}
+
+.btn-voltar:hover {
+  color: #ffffff;
+  border-color: #38bdf8;
+}
+
+.badge-aluno {
+  font-size: 0.85rem;
+  color: #38bdf8;
+  background-color: rgba(56, 189, 248, 0.1);
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+/* Card principal da aplicação */
+.card-api {
+  width: 100%;
+  max-width: 700px;
+  background-color: #131b2e;
+  border: 1px solid #1e293b;
+  border-radius: 20px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.card-api h1 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.card-api p.subtitulo {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+/* Botão de ação */
+.btn-acao {
+  background: linear-gradient(135deg, #2563eb, #06b6d4);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+  margin-bottom: 24px;
+}
+
+.btn-acao:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.btn-acao:active {
+  transform: translateY(0);
+}
+
+.btn-acao:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  transform: none;
+}
+
+/* Área de exibição da imagem */
+.caixa-imagem {
+  width: 100%;
+  height: 380px;
+  background-color: #0b0f19;
+  border: 2px dashed #1e293b;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.caixa-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none; /* Fica oculta até carregar */
+}
+
+.status-texto {
+  color: #64748b;
+  font-size: 1rem;
+}
+
+/* Caixa de informação extra (ex: raça ou link) */
+.info-extra {
+  margin-top: 16px;
+  padding: 12px;
+  background-color: #0b0f19;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  border: 1px solid #1e293b;
+}
+
+.info-extra span {
+  color: #38bdf8;
+  font-weight: bold;
+}
+/* --- Adições para Memes e Notícias --- */
+
+/* Deixa a imagem inteira visível sem cortar o meme */
+.caixa-imagem.modo-meme img {
+  object-fit: contain;
+  padding: 10px;
+}
+
+/* Caixa de destaque para manchete de notícia */
+.caixa-noticia {
+  background-color: #0b0f19;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  padding: 28px 24px;
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.tag-data {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #38bdf8;
+  background-color: rgba(56, 189, 248, 0.12);
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+.titulo-noticia {
+  font-size: 1.35rem;
+  line-height: 1.5;
+  color: #f8fafc;
+  margin-bottom: 20px;
+}
+
+.link-fonte {
+  display: inline-block;
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.link-fonte:hover {
+  text-decoration: underline;
+}

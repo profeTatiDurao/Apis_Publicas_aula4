@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Spaceflight News - Hector Ryan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="btn-voltar">← Voltar ao Portfólio</a>
+    <span class="badge-aluno">Hector Ryan • CrieGames</span>
+  </header>
+
+  <main class="card-api">
+    <h1>🚀 Notícias Espaciais (Spaceflight News)</h1>
+    <p class="subtitulo">Consumo da API pública <code>api.spaceflightnewsapi.net/v4/articles/</code></p>
+
+    <button id="btn-nova-noticia" class="btn-acao">Sortear Outra Notícia</button>
+
+    <div class="caixa-noticia">
+      <span id="data-noticia" class="tag-data">Carregando data...</span>
+      <h2 id="titulo-noticia" class="titulo-noticia">Buscando notícia na API...</h2>
+      <p id="resumo-noticia" style="color: #94a3b8; margin-bottom: 18px; line-height: 1.5;"></p>
+
+      <!-- Botão adicionado para traduzir o título e o resumo da notícia. -->
+      <button id="btn-traduzir-noticia" class="btn-acao">Traduzir notícia</button>
+      
+      <div class="caixa-imagem" style="height: 240px; margin-bottom: 18px;">
+        <p id="status-img-noticia" class="status-texto">Carregando imagem...</p>
+        <img id="foto-noticia" src="" alt="Imagem da notícia">
+      </div>
+
+      <a id="link-noticia" href="#" target="_blank" rel="noopener noreferrer" class="link-fonte">
+        Ler matéria completa ↗
+      </a>
+    </div>
+
+    <div class="info-extra">
+      Fonte da publicação: <span id="site-noticia">...</span>
+    </div>
+  </main>
+
+  <script src="js/noticias.js"></script>
+</body>
+</html>

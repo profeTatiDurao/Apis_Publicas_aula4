@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API OpenSky Voos - Hector Ryan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="btn-voltar">← Voltar ao Portfólio</a>
+    <span class="badge-aluno">Hector Ryan • CrieGames</span>
+  </header>
+
+  <main class="card-api" style="max-width: 850px;">
+    <h1>✈️ Radar de Voos em Tempo Real (OpenSky)</h1>
+    
+    <button id="btn-atualizar-voos" class="btn-acao">Atualizar Radar (Amostra de 8 Voos)</button>
+
+    <p id="status-voos" class="status-texto">Conectando aos satélites da OpenSky...</p>
+
+    <!-- O método .map() vai preencher esta div com os voos ativos -->
+    <div id="painel-voos" class="grade-catalogo"></div>
+
+    <div class="info-extra">
+      Total de aeronaves monitoradas no mundo agora: <span id="total-voos">...</span>
+    </div>
+  </main>
+
+  <script src="js/voos.js"></script>
+</body>
+</html>
